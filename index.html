@@ -818,6 +818,47 @@ body {
 }
 .proj-stmt a:hover { border-color: var(--accent); }
 
+/* SERIES PAGE */
+.series-cover {
+  position: relative;
+  overflow: hidden;
+  height: 56vh;
+  margin-bottom: clamp(32px,5vw,56px);
+}
+.series-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.series-body {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: clamp(32px,5vw,80px);
+  align-items: start;
+  border-top: 1px solid var(--rule);
+  padding-top: clamp(32px,5vw,56px);
+  padding-bottom: clamp(16px,3vw,32px);
+}
+.series-intro {
+  font-size: clamp(14px,1.4vw,17px);
+  color: rgba(240,240,240,0.75);
+  line-height: 1.8;
+}
+.series-intro p + p { margin-top: 1.2em; }
+.series-stmt {
+  font-size: clamp(13px,1.2vw,15px);
+  color: var(--muted);
+  line-height: 1.8;
+}
+.series-stmt p + p { margin-top: 1em; }
+.series-stmt a { color: var(--accent); text-decoration: none; }
+
+@media (max-width: 760px) {
+  .series-cover { height: 40vh; }
+  .series-body { grid-template-columns: 1fr; gap: 24px; }
+}
+
 /* Project meta sidebar */
 .proj-meta-col { }
 .proj-meta-item {
@@ -1233,6 +1274,39 @@ a:hover {
 </div>
 
 <!-- ═══ PROJECT PAGE ═══ -->
+<!-- ═══ SERIES PAGE ═══ -->
+<div id="page-series" class="page">
+  <div class="wrap">
+
+    <div class="project-header">
+      <div>
+        <div class="project-eyebrow" id="series-eyebrow"></div>
+        <h1 class="project-title-h" id="series-title"></h1>
+        <p class="project-sub" id="series-sub"></p>
+      </div>
+      <button class="project-back" onclick="goBack()">
+        <svg viewBox="0 0 24 24"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span data-i18n="back">Back</span>
+      </button>
+    </div>
+
+    <div class="series-cover"><img id="series-cover" alt=""></div>
+
+    <div class="series-body">
+      <div class="series-intro" id="series-intro"></div>
+      <div class="series-stmt" id="series-stmt"></div>
+    </div>
+
+    <div class="section-label" data-i18n="series.chapters">Chapters</div>
+    <div class="projects-grid" id="grid-series"></div>
+
+    <footer class="site-footer">
+      <div class="footer-logo">frame.<b>899</b></div>
+      <div class="footer-copy">Cyprus Art Collective — Limassol</div>
+    </footer>
+  </div>
+</div>
+
 <div id="page-project" class="page">
   <div class="wrap">
 
@@ -1312,6 +1386,9 @@ const I18N = {
     "contacts.col2": "Press & work",
     "back": "Back",
     "related": "More works",
+    "related.series": "Other chapters",
+    "series.label": "Series",
+    "series.chapters": "Chapters",
     "collab.label": "Collab"
   },
   ru: {
@@ -1334,6 +1411,9 @@ const I18N = {
     "contacts.col2": "Пресс и работа",
     "back": "Назад",
     "related": "Ещё работы",
+    "related.series": "Другие выпуски",
+    "series.label": "Серия",
+    "series.chapters": "Выпуски",
     "collab.label": "Коллаб"
   }
 };
@@ -1430,6 +1510,8 @@ const PROJECTS = {
       en: `In collaboration with Tatiana Yaksina\n\nWhite Stones, Limassol`,
       ru: `В коллаборации с Татьяной Яксиной\n\nБелые камни, Лимассол`
     },
+    short: { en: "00 Anemóne coronária", ru: "00 Anemóne coronária" },
+    series: "cyprus_flora",
     folder: "anem", count: 9, vimeo: "1163668846", collab: false
   },
   flora_dianthus: {
@@ -1443,6 +1525,8 @@ const PROJECTS = {
       en: `In collaboration with Tatiana Yaksina\n\nPetra tou Romiou (Aphrodite's Beach)`,
       ru: `В коллаборации с Татьяной Яксиной\n\nПетра ту Ромиу (Пляж Афродиты)`
     },
+    short: { en: "01 Dianthus cyprius", ru: "01 Dianthus cyprius" },
+    series: "cyprus_flora",
     folder: "Cyprus_Flora_Dianthus_", images: ["01","02","03","04","05","06","07"], vimeo: "1163659564", collab: false
   },
   flora_gladiolus: {
@@ -1456,6 +1540,8 @@ const PROJECTS = {
       en: `In collaboration with Tatiana Yaksina\n\nPetra tou Romiou (Aphrodite's Beach)`,
       ru: `В коллаборации с Татьяной Яксиной\n\nПетра ту Ромиу (Пляж Афродиты)`
     },
+    short: { en: "02 Gladiolus triphyllus", ru: "02 Gladiolus triphyllus" },
+    series: "cyprus_flora",
     folder: "Cyprus_Flora_Gladiolus_", images: ["01","02","03","04","06","07","08"], vimeo: "1163662472", collab: false
   },
   flora_delonix: {
@@ -1469,6 +1555,8 @@ const PROJECTS = {
       en: `In collaboration with Tatiana Yaksina\n\nNear Agios Amvrosios`,
       ru: `В коллаборации с Татьяной Яксиной\n\nОколо Агиос Амвросиос`
     },
+    short: { en: "03 Delonix regia", ru: "03 Delonix regia" },
+    series: "cyprus_flora",
     folder: "Cyprus_Flora_Delonix_", images: ["02","03","05","06","07"], vimeo: "1163659258", collab: false
   },
   flora_tulip: {
@@ -1482,6 +1570,8 @@ const PROJECTS = {
       en: `In collaboration with Tatiana Yaksina\n\nDhiarizos Gorge`,
       ru: `В коллаборации с Татьяной Яксиной\n\nущелье Дьяризос`
     },
+    short: { en: "04 Tulipa cypria", ru: "04 Tulipa cypria" },
+    series: "cyprus_flora",
     folder: "Cyprus_Flora_Tulip_", images: ["01","02","03","04","05","06","07"], vimeo: "1163666484", collab: false
   }
 };
@@ -1510,11 +1600,37 @@ function buildMedia() {
 buildMedia();
 
 /* ══════════════════════════════════════
+   SERIES
+══════════════════════════════════════ */
+const SERIES = {
+  cyprus_flora: {
+    title: { en: "Cyprus Flora", ru: "Cyprus Flora" },
+    sub: { en: "2025 · Cyprus · video series · 5 chapters", ru: "2025 · Кипр · видео-серия · 5 выпусков" },
+    intro: {
+      en: `Cyprus Flora is an ongoing video series about the plants of this island — endemic, Mediterranean, and naturalised species that shape the landscape we live in.\n\nEach chapter follows a single species to the place where it actually grows: a limestone cliff above the sea, a gorge that blooms for two weeks a year, a roadside tree with an impossible crown. We work with light and projection on site, letting the plant meet an image of itself.\n\nThe series grew out of a simple desire to notice where we are. Most of these flowerings are brief and easy to miss; the work is an attempt to hold that brevity a little longer.`,
+      ru: `Cyprus Flora — продолжающаяся видео-серия о растениях острова: эндемиках, средиземноморских и прижившихся видах, из которых складывается ландшафт, где мы живём.\n\nКаждый выпуск посвящён одному виду и снят там, где он действительно растёт: известняковая скала над морем, ущелье, цветущее две недели в году, придорожное дерево с невозможной кроной. Мы работаем со светом и проекцией на месте, позволяя растению встретиться с собственным изображением.\n\nСерия выросла из простого желания замечать место, в котором находишься. Большинство этих цветений коротки и почти незаметны — работа пытается задержать их чуть дольше.`
+    },
+    stmt: {
+      en: `In collaboration with Tatiana Yaksina`,
+      ru: `В коллаборации с Татьяной Яксиной`
+    },
+    grid: "assets/images/anem00image2.webp",
+    hero: "assets/images/anem00image.webp",
+    items: ['flora','flora_dianthus','flora_gladiolus','flora_delonix','flora_tulip']
+  }
+};
+
+/* Grid/hero keys prefixed with "series:" resolve to a series card */
+function isSeriesKey(k) { return typeof k === 'string' && k.startsWith('series:'); }
+function seriesFromKey(k) { return SERIES[k.slice(7)]; }
+
+/* ══════════════════════════════════════
    ROUTING
 ══════════════════════════════════════ */
 let currentPage = 'home';
 let previousPage = 'home';
 let currentProjectId = null;
+let currentSeriesId = null;
 
 function navigate(page, anchor, projectId) {
   previousPage = currentPage;
@@ -1523,6 +1639,8 @@ function navigate(page, anchor, projectId) {
   // Update hash
   if (page === 'project' && projectId) {
     location.hash = 'project/' + projectId;
+  } else if (page === 'series' && projectId) {
+    location.hash = 'series/' + projectId;
   } else if (page === 'about') {
     location.hash = 'about';
   } else if (page === 'contacts') {
@@ -1557,6 +1675,10 @@ function showPage(page, anchor, projectId) {
     currentProjectId = projectId;
     openProject(projectId);
     window.scrollTo(0, 0);
+  } else if (page === 'series' && projectId) {
+    currentSeriesId = projectId;
+    openSeries(projectId);
+    window.scrollTo(0, 0);
   } else {
     window.scrollTo(0, 0);
   }
@@ -1565,7 +1687,13 @@ function showPage(page, anchor, projectId) {
 }
 
 function goBack() {
+  // From a series chapter, go back up to the series page
+  if (currentPage === 'project' && currentProjectId) {
+    const sid = PROJECTS[currentProjectId] && PROJECTS[currentProjectId].series;
+    if (sid) { navigate('series', null, sid); return; }
+  }
   if (previousPage === 'project') previousPage = 'home';
+  if (previousPage === 'series') { navigate('home', 'projects'); return; }
   navigate(previousPage === currentPage ? 'home' : previousPage);
 }
 
@@ -1584,6 +1712,10 @@ function handleHash() {
   } else if (hash.startsWith('project/')) {
     const id = hash.replace('project/', '');
     if (PROJECTS[id]) showPage('project', null, id);
+    else showPage('home');
+  } else if (hash.startsWith('series/')) {
+    const id = hash.replace('series/', '');
+    if (SERIES[id]) showPage('series', null, id);
     else showPage('home');
   } else if (hash === 'projects' || hash === 'collabs') {
     showPage('home', hash);
@@ -1607,7 +1739,7 @@ function closeMobileMenu() {
 /* ══════════════════════════════════════
    HERO SLIDER
 ══════════════════════════════════════ */
-const HERO_ORDER = ['flora','flora_dianthus','flora_gladiolus','flora_delonix','flora_tulip','mycy','trace','tri','water'];
+const HERO_ORDER = ['series:cyprus_flora','mycy','trace','tri','water'];
 
 function buildHero() {
   const slidesEl = document.getElementById('hero-slides');
@@ -1677,7 +1809,10 @@ function buildHero() {
   // Click → go to project
   slidesEl.addEventListener('click', e => {
     const slide = e.target.closest('.hero-slide');
-    if (slide && slide.dataset.project) {
+    if (!slide) return;
+    if (slide.dataset.series) {
+      navigate('series', null, slide.dataset.series);
+    } else if (slide.dataset.project) {
       navigate('project', null, slide.dataset.project);
     }
   });
@@ -1686,6 +1821,20 @@ function buildHero() {
 }
 
 function makeHeroSlide(id) {
+  if (isSeriesKey(id)) {
+    const s = seriesFromKey(id);
+    const a = document.createElement('article');
+    a.className = 'hero-slide';
+    a.dataset.series = id.slice(7);
+    const img = document.createElement('img');
+    img.src = s.hero;
+    img.alt = s.title[LANG];
+    const meta = document.createElement('div');
+    meta.className = 'hero-slide-meta';
+    meta.innerHTML = `<h3>${s.title[LANG]}</h3><p>${s.sub[LANG]}</p>`;
+    a.append(img, meta);
+    return a;
+  }
   const p = PROJECTS[id];
   const a = document.createElement('article');
   a.className = 'hero-slide';
@@ -1704,7 +1853,7 @@ function makeHeroSlide(id) {
 /* ══════════════════════════════════════
    GRIDS
 ══════════════════════════════════════ */
-const PROJECTS_ORDER = ['flora','flora_dianthus','flora_gladiolus','flora_delonix','flora_tulip','mycy','water'];
+const PROJECTS_ORDER = ['series:cyprus_flora','mycy','water'];
 const COLLABS_ORDER = ['trace','tri'];
 
 function buildGrids() {
@@ -1712,22 +1861,63 @@ function buildGrids() {
   buildGrid('grid-collabs', COLLABS_ORDER);
 }
 
-function buildGrid(containerId, order) {
+function buildGrid(containerId, order, opts) {
   const el = document.getElementById(containerId);
   if (!el) return;
+  const short = opts && opts.short;
   el.innerHTML = '';
   order.forEach(k => {
+    if (isSeriesKey(k)) {
+      const s = seriesFromKey(k);
+      if (!s) return;
+      const sid = k.slice(7);
+      const card = document.createElement('article');
+      card.className = 'proj-card';
+      card.innerHTML = `
+        <div class="proj-card-tag">${t('series.label')}</div>
+        <div class="proj-thumb"><img src="${s.grid}" alt="${s.title[LANG]}"></div>
+        <div class="proj-info"><h3>${s.title[LANG]}</h3><p>${s.sub[LANG]}</p></div>
+      `;
+      card.addEventListener('click', () => navigate('series', null, sid));
+      el.append(card);
+      return;
+    }
     const p = PROJECTS[k];
+    if (!p) return;
+    const heading = (short && p.short) ? p.short[LANG] : p.title[LANG];
     const card = document.createElement('article');
     card.className = 'proj-card';
     card.innerHTML = `
       ${p.collab ? `<div class="proj-card-tag">${t('collab.label')}</div>` : ''}
-      <div class="proj-thumb"><img src="${p.grid}" alt="${p.title[LANG]}" onerror="this.src='${p.media[0]?.src || ''}'"></div>
-      <div class="proj-info"><h3>${p.title[LANG]}</h3><p>${p.sub[LANG]}</p></div>
+      <div class="proj-thumb"><img src="${p.grid}" alt="${heading}" onerror="this.src='${p.media[0]?.src || ''}'"></div>
+      <div class="proj-info"><h3>${heading}</h3><p>${p.sub[LANG]}</p></div>
     `;
     card.addEventListener('click', () => navigate('project', null, k));
     el.append(card);
   });
+}
+
+/* ══════════════════════════════════════
+   SERIES PAGE
+══════════════════════════════════════ */
+function openSeries(id) {
+  const s = SERIES[id];
+  if (!s) return;
+  currentSeriesId = id;
+  document.getElementById('series-eyebrow').textContent = t('series.label');
+  document.getElementById('series-title').textContent = s.title[LANG];
+  document.getElementById('series-sub').textContent = s.sub[LANG];
+  document.getElementById('series-cover').src = s.hero;
+  document.getElementById('series-intro').innerHTML = wrapText(s.intro[LANG]);
+  const stmtEl = document.getElementById('series-stmt');
+  const stmt = s.stmt && s.stmt[LANG];
+  if (stmt && stmt.trim()) {
+    stmtEl.innerHTML = stmt.includes('<') ? stmt : wrapText(stmt);
+    stmtEl.style.display = '';
+  } else {
+    stmtEl.style.display = 'none';
+  }
+  buildGrid('grid-series', s.items, { short: true });
 }
 
 /* ══════════════════════════════════════
@@ -1744,7 +1934,9 @@ function openProject(id) {
   projItems = p.media;
 
   // Header
-  document.getElementById('proj-eyebrow').textContent = p.collab ? t('collab.label') : 'frame.899';
+  document.getElementById('proj-eyebrow').textContent =
+    (p.series && SERIES[p.series]) ? SERIES[p.series].title[LANG]
+    : p.collab ? t('collab.label') : 'frame.899';
   document.getElementById('proj-title').textContent = p.title[LANG];
   document.getElementById('proj-sub').textContent = p.sub[LANG];
 
@@ -1894,18 +2086,44 @@ function buildProjThumbs() {
 
 function buildRelated(currentId) {
   const relEl = document.getElementById('proj-related');
+  const labelEl = document.querySelector('#proj-related-wrap .section-label');
   relEl.innerHTML = '';
-  const all = Object.keys(PROJECTS).filter(k => k !== currentId);
-  const picks = shuffle(all).slice(0, 3);
+
+  const sid = PROJECTS[currentId] && PROJECTS[currentId].series;
+  let picks, short = false;
+
+  if (sid && SERIES[sid]) {
+    // Inside a series: show the sibling chapters, in order
+    picks = SERIES[sid].items.filter(k => k !== currentId);
+    short = true;
+    if (labelEl) { labelEl.setAttribute('data-i18n', 'related.series'); labelEl.textContent = t('related.series'); }
+  } else {
+    // Outside: random other works, with the series as a single card
+    const all = Object.keys(PROJECTS).filter(k => k !== currentId && !PROJECTS[k].series);
+    picks = shuffle(all.concat(Object.keys(SERIES).map(s => 'series:' + s))).slice(0, 3);
+    if (labelEl) { labelEl.setAttribute('data-i18n', 'related'); labelEl.textContent = t('related'); }
+  }
+
   picks.forEach(k => {
-    const p = PROJECTS[k];
     const card = document.createElement('article');
     card.className = 'proj-card';
-    card.innerHTML = `
-      <div class="proj-thumb"><img src="${p.grid}" alt="${p.title[LANG]}" onerror="this.src='${p.media[0]?.src || ''}'"></div>
-      <div class="proj-info"><h3>${p.title[LANG]}</h3><p>${p.sub[LANG]}</p></div>
-    `;
-    card.addEventListener('click', () => { navigate('project', null, k); });
+    if (isSeriesKey(k)) {
+      const s = seriesFromKey(k);
+      card.innerHTML = `
+        <div class="proj-card-tag">${t('series.label')}</div>
+        <div class="proj-thumb"><img src="${s.grid}" alt="${s.title[LANG]}"></div>
+        <div class="proj-info"><h3>${s.title[LANG]}</h3><p>${s.sub[LANG]}</p></div>
+      `;
+      card.addEventListener('click', () => { navigate('series', null, k.slice(7)); });
+    } else {
+      const p = PROJECTS[k];
+      const heading = (short && p.short) ? p.short[LANG] : p.title[LANG];
+      card.innerHTML = `
+        <div class="proj-thumb"><img src="${p.grid}" alt="${heading}" onerror="this.src='${p.media[0]?.src || ''}'"></div>
+        <div class="proj-info"><h3>${heading}</h3><p>${p.sub[LANG]}</p></div>
+      `;
+      card.addEventListener('click', () => { navigate('project', null, k); });
+    }
     relEl.append(card);
   });
 }
@@ -1931,9 +2149,12 @@ function rebuildAll() {
   buildHero();
   buildGrids();
   applyI18n();
-  // If on project page, re-render with new lang
+  // If on project/series page, re-render with new lang
   if (currentPage === 'project' && currentProjectId) {
     openProject(currentProjectId);
+  }
+  if (currentPage === 'series' && currentSeriesId) {
+    openSeries(currentSeriesId);
   }
 }
 
