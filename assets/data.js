@@ -169,8 +169,8 @@ window.WORKS = [
      }
     ],
     "text": {
-     "en": "In the sketch the waterfall was at the far end of a hall, and people watched it from sofas, like a screen.\n\nIn the real room we brought it much closer. The fabric covers the wall and continues overhead, so the water starts above you. The reflective floor carries it on under your feet, and the only furniture left is a few silver cushions.",
-     "ru": "В эскизе водопад был в дальнем конце зала, и на него смотрели с диванов, как на экран.\n\nВ настоящей комнате мы придвинули его вплотную. Ткань закрывает стену и продолжается над головой, поэтому вода начинается прямо над вами. Отражающий пол ведёт её дальше под ноги, а из мебели осталось несколько серебристых пуфов."
+     "en": "In the sketch the waterfall was at the far end of a hall, and people watched it from a distance, like a screen.\n\nIn the real room we brought it much closer. The fabric covers the wall and continues overhead, so the water starts above you. We also made the floor mirrored. The projection and the light repeat in it, so the waterfall doesn’t stop at the wall and carries on under your feet.",
+     "ru": "В эскизе водопад был в дальнем конце зала, и на него смотрели издалека, как на экран.\n\nВ настоящей комнате мы придвинули его вплотную. Ткань закрывает стену и продолжается над головой, поэтому вода начинается прямо над вами. Пол мы сделали зеркальным. В нём повторяются проекция и свет, поэтому водопад не заканчивается у стены, а продолжается под ногами."
     }
    }
   ],
