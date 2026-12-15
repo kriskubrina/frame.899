@@ -32,6 +32,10 @@ window.WORKS = [
    "en": "Mikhail Terekhov",
    "ru": "Михаил Терехов"
   },
+  "tech3": {
+   "en": "Kolla Tech Team",
+   "ru": "Kolla Tech Team"
+  },
   "shown": [
    {
     "en": "Cyberness: Oasis Market, Kolla, Limassol, September 2026",
@@ -680,8 +684,8 @@ window.WORKS = [
 
 window.UI = {
  "h1": {
-  "en": "Art, experiments, sea breeze.",
-  "ru": "Арт, эксперименты, морской бриз."
+  "en": "Projections and interactive works about the island we live on.",
+  "ru": "Проекции и интерактивные работы про остров, на котором мы живём."
  },
  "intro": {
   "en": "frame.899 is Kristina Kubrina and Ivan Maksimov. We make projections, interactive installations and digital worlds in Limassol, Cyprus.",
@@ -775,6 +779,10 @@ window.UI = {
   "video2": {
    "en": "Video engineer",
    "ru": "Видеоинженер"
+  },
+  "tech3": {
+   "en": "Technical support",
+   "ru": "Техническая поддержка"
   },
   "tech": {
    "en": "Technology",
