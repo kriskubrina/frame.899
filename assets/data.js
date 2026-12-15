@@ -25,8 +25,8 @@ window.WORKS = [
    "wip_controller"
   ],
   "shown": {
-   "en": "WIP Arts & Technology Festival, Nicosia, 16–25 October 2026",
-   "ru": "WIP Arts & Technology Festival, Никосия, 16–25 октября 2026"
+   "en": "WIP Arts & Technology Festival, Nicosia, 16–25 October 2026. Kolla Market, Limassol, October 2025",
+   "ru": "WIP Arts & Technology Festival, Никосия, 16–25 октября 2026. Kolla Market, Лимассол, октябрь 2025"
   },
   "music": {
    "en": "analog_mannequin, Milk Cassette X.mp3",
@@ -86,12 +86,118 @@ window.WORKS = [
   ]
  },
  {
+  "slug": "oasis",
+  "title": {
+   "en": "Oasis",
+   "ru": "Оазис"
+  },
+  "year": "2026",
+  "place": {
+   "en": "Kolla, Limassol",
+   "ru": "Kolla, Лимассол"
+  },
+  "type": {
+   "en": "Immersive space with projection and light",
+   "ru": "Пространство с проекцией и светом"
+  },
+  "with": {
+   "en": "Polina Koroleva and Kolla",
+   "ru": "Полина Королева и Kolla"
+  },
+  "tech2": {
+   "en": "Maxim Tulin",
+   "ru": "Максим Тулин"
+  },
+  "video2": {
+   "en": "Mikhail Terekhov",
+   "ru": "Михаил Терехов"
+  },
+  "line": {
+   "en": "A cool room full of water, made for the middle of a dry August.",
+   "ru": "Прохладная комната, полная воды, для середины засушливого августа."
+  },
+  "row": [
+   "oasis_drops",
+   "oasis_waterfall",
+   "oasis_violet",
+   "oasis_blue"
+  ],
+  "lead": [
+   "oasis_drops",
+   "oasis_waterfall",
+   "oasis_violet",
+   "oasis_blue"
+  ],
+  "leadGoal": 2.2,
+  "text": {
+   "en": "August 2026 in Limassol was hot and dry, and we wanted to give people a corner where they could cool down. Together with Polina Koroleva and Kolla we turned a whole room into a space filled with water.\n\nWater was projected onto fabric that covered the wall and the ceiling, running down as a waterfall or breaking up into slow drops. The reflective floor picked up the light, and there were silver cushions to sit on.",
+   "ru": "В августе 2026 в Лимассоле было жарко и сухо, и нам хотелось дать людям уголок, где можно остыть. Вместе с Полиной Королевой и Kolla мы превратили целую комнату в пространство, наполненное водой.\n\nВода проецировалась на ткань, которая закрывала стену и потолок: то стекала водопадом, то распадалась на медленные капли. Отражающий пол подхватывал свет, а сидеть можно было на серебристых пуфах."
+  },
+  "section": {
+   "title": {
+    "en": "Concept",
+    "ru": "Концепт"
+   },
+   "img": "oasis_concept",
+   "text": {
+    "en": "This is the render we started from: a waterfall on fabric, light along the walls, blue translucent curtains and soft places to sit.",
+    "ru": "С этого рендера всё началось: водопад на ткани, свет вдоль стен, синие полупрозрачные шторы и мягкие места, где можно посидеть."
+   }
+  },
+  "gallery": []
+ },
+ {
+  "slug": "solv",
+  "title": {
+   "en": "SØLV",
+   "ru": "SØLV"
+  },
+  "year": "2026",
+  "place": {
+   "en": "SØLV jewellery studio, Limassol",
+   "ru": "Ювелирная студия SØLV, Лимассол"
+  },
+  "type": {
+   "en": "Projection for an event",
+   "ru": "Проекция для ивента"
+  },
+  "line": {
+   "en": "A projection for a Limassol jewellery studio, where a silver ring becomes a window onto the sea.",
+   "ru": "Проекция для ювелирной студии в Лимассоле: серебряное кольцо становится окном в море."
+  },
+  "row": [
+   "solv_wall",
+   "solv_guest",
+   "solv_ring_sq"
+  ],
+  "lead": [
+   "solv_wall",
+   "solv_guest"
+  ],
+  "leadGoal": 1.8,
+  "link": {
+   "href": "https://solv.store/",
+   "label": {
+    "en": "SØLV jewellery studio",
+    "ru": "Ювелирная студия SØLV"
+   }
+  },
+  "text": {
+   "en": "In September 2026 we made a projection for an event at SØLV, a jewellery studio in Limassol that works with silver by hand.\n\nWe used the studio’s own pieces as the reference. Their uneven, melted shapes grew into a large silver ring on the wall, and inside it we put what those shapes reminded us of: waves, foam and splashes of water. The result is very much about Cyprus, like the studio itself.",
+   "ru": "В сентябре 2026 мы сделали проекцию для ивента в SØLV, ювелирной студии в Лимассоле, где серебряные украшения делают вручную.\n\nРеференсом стали сами изделия студии. Их неровные, будто оплавленные формы выросли на стене в большое серебряное кольцо, а внутри появилось то, что эти формы нам напомнили: волны, пена и брызги. Получился очень кипрский проект, как и сама студия."
+  },
+  "gallery": [
+   "solv_ring",
+   "solv_logo"
+  ]
+ },
+ {
   "slug": "cyprus-flora",
   "title": {
    "en": "Cyprus Flora",
    "ru": "Cyprus Flora"
   },
-  "year": "2025",
+  "year": "2025–2026",
   "place": {
    "en": "Cyprus, various locations",
    "ru": "Кипр, разные места"
@@ -125,6 +231,26 @@ window.WORKS = [
    "delonix-regia",
    "tulipa-cypria"
   ],
+  "shown": {
+   "en": "BYOB Cyprus x modular session, September 2026. Kolla, Limassol, May 2026. Afterburn Cyprus, October 2025",
+   "ru": "BYOB Cyprus x modular session, сентябрь 2026. Kolla, Лимассол, май 2026. Afterburn Cyprus, октябрь 2025"
+  },
+  "section": {
+   "title": {
+    "en": "At Kolla, May 2026",
+    "ru": "На Kolla, май 2026"
+   },
+   "img": "flora_kolla_3",
+   "text": {
+    "en": "In May 2026 the flowers came to the city. We showed the series at Kolla in Limassol and projected it onto a large window, so the petals and leaves were split by its frames.",
+    "ru": "В мае 2026 цветы оказались в городе. Мы показали серию на Kolla в Лимассоле и спроецировали её на большое окно, переплёт которого делил лепестки и листья на части."
+   },
+   "gallery": [
+    "flora_kolla_1",
+    "flora_kolla_2"
+   ],
+   "goal": 1.6
+  },
   "gallery": []
  },
  {
@@ -536,6 +662,14 @@ window.UI = {
    "en": "Shown at",
    "ru": "Показ"
   },
+  "tech2": {
+   "en": "Technical director",
+   "ru": "Технический директор"
+  },
+  "video2": {
+   "en": "Video engineer",
+   "ru": "Видеоинженер"
+  },
   "tech": {
    "en": "Technology",
    "ru": "Технологии"
@@ -557,7 +691,10 @@ window.UI = {
 
 window.SHOWS = [
  [
-  "2026",
+  {
+   "en": "Oct 2026",
+   "ru": "Окт 2026"
+  },
   {
    "en": "WIP Arts & Technology Festival, Nicosia",
    "ru": "WIP Arts & Technology Festival, Никосия"
@@ -566,46 +703,126 @@ window.SHOWS = [
    "en": "My Cyprus Walk",
    "ru": "My Cyprus Walk"
   },
-  "my-cyprus-walk"
+  "my-cyprus-walk",
+  "https://2026wip.cyens.org.cy/my-cyprus-walk/"
  ],
  [
-  "2026",
+  {
+   "en": "Sep 2026",
+   "ru": "Сен 2026"
+  },
   {
    "en": "BYOB Cyprus x modular session",
    "ru": "BYOB Cyprus x modular session"
   },
   {
-   "en": "Wall projection",
-   "ru": "Проекция на стену"
+   "en": "Cyprus Flora",
+   "ru": "Cyprus Flora"
   },
+  "cyprus-flora",
+  "https://www.instagram.com/byob.cyprus/"
+ ],
+ [
+  {
+   "en": "Sep 2026",
+   "ru": "Сен 2026"
+  },
+  {
+   "en": "SØLV jewellery studio, Limassol",
+   "ru": "Ювелирная студия SØLV, Лимассол"
+  },
+  {
+   "en": "SØLV",
+   "ru": "SØLV"
+  },
+  "solv",
+  "https://solv.store/"
+ ],
+ [
+  {
+   "en": "Aug 2026",
+   "ru": "Авг 2026"
+  },
+  {
+   "en": "Kolla, Limassol",
+   "ru": "Kolla, Лимассол"
+  },
+  {
+   "en": "Oasis",
+   "ru": "Оазис"
+  },
+  "oasis",
   ""
  ],
  [
-  "2025",
   {
-   "en": "Kolla Market, June and November editions, Limassol",
-   "ru": "Kolla Market, июньский и ноябрьский выпуски, Лимассол"
+   "en": "May 2026",
+   "ru": "Май 2026"
   },
   {
-   "en": "Trace x Kolla",
-   "ru": "Trace x Kolla"
+   "en": "Kolla, Limassol",
+   "ru": "Kolla, Лимассол"
   },
-  "trace-x-kolla"
+  {
+   "en": "Cyprus Flora",
+   "ru": "Cyprus Flora"
+  },
+  "cyprus-flora",
+  ""
  ],
  [
-  "2025",
+  {
+   "en": "Oct 2025",
+   "ru": "Окт 2025"
+  },
   {
    "en": "Afterburn Cyprus",
    "ru": "Afterburn Cyprus"
   },
   {
-   "en": "Participation",
-   "ru": "Участие"
+   "en": "Cyprus Flora",
+   "ru": "Cyprus Flora"
   },
+  "cyprus-flora",
+  "https://www.instagram.com/afterburn.cy/"
+ ],
+ [
+  {
+   "en": "Oct 2025",
+   "ru": "Окт 2025"
+  },
+  {
+   "en": "Kolla Market, Limassol",
+   "ru": "Kolla Market, Лимассол"
+  },
+  {
+   "en": "My Cyprus Walk",
+   "ru": "My Cyprus Walk"
+  },
+  "my-cyprus-walk",
   ""
  ],
  [
-  "2025",
+  {
+   "en": "Summer 2025",
+   "ru": "Лето 2025"
+  },
+  {
+   "en": "Kolla Market, Limassol",
+   "ru": "Kolla Market, Лимассол"
+  },
+  {
+   "en": "Trace x Kolla",
+   "ru": "Trace x Kolla"
+  },
+  "trace-x-kolla",
+  ""
+ ],
+ [
+  {
+   "en": "2025",
+   "ru": "2025"
+  },
   {
    "en": "Gallery installation, Moscow",
    "ru": "Галерейная инсталляция, Москва"
@@ -614,7 +831,8 @@ window.SHOWS = [
    "en": "Trinitron Connect II",
    "ru": "Trinitron Connect II"
   },
-  "trinitron-connect-ii"
+  "trinitron-connect-ii",
+  ""
  ]
 ];
 

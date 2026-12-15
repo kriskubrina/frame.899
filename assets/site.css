@@ -57,7 +57,7 @@ main{padding:0 var(--pad);min-height:70vh}
 .list{margin-bottom:var(--block)}
 .list h2,.h2{font-size:clamp(26px,2.7vw,44px);line-height:1.08;letter-spacing:-.03em;margin-bottom:clamp(20px,2.4vw,40px)}
 .list ul{list-style:none}
-.list li{display:grid;grid-template-columns:5em minmax(0,7fr) minmax(0,4fr);gap:4px 24px;padding:15px 0;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:8em minmax(0,7fr) minmax(0,4fr);gap:4px 24px;padding:15px 0;border-top:1px solid var(--line)}
 .list li>:last-child{text-align:right}
 .list li span:first-child{color:var(--soft)}
 
@@ -129,8 +129,8 @@ dialog .x::after{content:"";position:absolute;inset:23px 12px;background:current
   .work .cap{grid-template-columns:minmax(0,1fr)}.work .where{text-align:left}
   
   .row.home{flex-wrap:wrap}.row.home>.wide{flex:1 0 100%}
-  .row.home>.wide:first-child+:last-child,.row.home>:not(.wide):first-child~:nth-child(3){display:none}
-  .list li{grid-template-columns:3.4em minmax(0,1fr)}.list li>:last-child{grid-column:2;text-align:left;color:var(--soft)}
+  .row.home>.wide:first-child+:last-child,.row.home>:not(.wide):first-child~:nth-child(n+3){display:none}
+  .list li{grid-template-columns:6.4em minmax(0,1fr)}.list li>:last-child{grid-column:2;text-align:left;color:var(--soft)}
   .lead img{height:auto}.lamps{aspect-ratio:4/5}.lamps img{height:100%;object-fit:cover}
   .chapters a,.chapters a:nth-child(-n+2){grid-column:span 6}
   .split .pic{max-width:100%}
