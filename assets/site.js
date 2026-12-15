@@ -24,7 +24,7 @@ let shots = [];                       // pictures of the open page, for the ligh
 const shot = (n, alt) => { shots.push([n, alt]); return `<button type="button" data-shot="${shots.length - 1}">${img(n, alt)}</button>`; };
 
 /* split a gallery into full-width rows without cropping anything */
-function rows(names, alt, wide = 3.1, phone = 1.5) {
+function rows(names, alt, wide = 3.1, phone = 1.5, caps) {
   const goal = small() ? phone : wide, out = [];
   let cur = [], sum = 0;
   names.forEach((n, i) => {
@@ -33,7 +33,7 @@ function rows(names, alt, wide = 3.1, phone = 1.5) {
     cur.push(n); sum += r;
     if (i === names.length - 1) out.push([cur, sum]);
   });
-  return `<div class="rows">${out.map(([c, s]) => `<div class="row">${c.map(n => `<div style="--r:${ratio(n)}">${shot(n, alt)}</div>`).join('')}${s < goal * .58 ? `<div class="rest" style="--r:${(goal - s).toFixed(3)}"></div>` : ''}</div>`).join('')}</div>`;
+  return `<div class="rows">${out.map(([c, s]) => `<div class="row">${c.map(n => `<div style="--r:${ratio(n)}">${shot(n, caps ? t(caps[names.indexOf(n)]) : alt)}${caps ? `<span class="tag">${esc(t(caps[names.indexOf(n)]))}</span>` : ''}</div>`).join('')}${goal < 9 && !small() && s < goal * .58 ? `<div class="rest" style="--r:${(goal - s).toFixed(3)}"></div>` : ''}</div>`).join('')}</div>`;
 }
 
 function home() {
@@ -53,16 +53,15 @@ function work(w) {
   const next = list[(list.indexOf(w) + 1) % list.length];
   let h = `<section class="title"><h1>${esc(name)}</h1>${w.series ? `<p><a href="#${w.series}">${esc(t(UI.series))}</a></p>` : ''}</section>`;
   if (w.lamps) h += `<div class="lead lamps">${img(w.lamps[0], name, 1)}${img(w.lamps[1], '', 1).replace('<img', '<img class="night"')}<button type="button" data-lamps aria-pressed="false">${esc(t(UI.lampsOn))}</button></div>`;
-  else if (w.lead) h += rows(w.lead, name, w.leadGoal, 1.2);
+  else if (w.lead) h += rows(w.lead, name, w.leadGoal, 1.7);
   else if (w.vimeo) h += `<div class="video" style="aspect-ratio:${Math.max(1.6, ratio(w.cover))}"><button class="watch" type="button" data-vimeo="${w.vimeo}">${img(w.cover, name, 1)}<span>${esc(t(UI.play))}</span></button></div>`;
   else h += `<div class="lead">${img(w.cover, name, 1)}</div>`;
-  h += `<section class="body"><dl class="facts">${facts.map(([k, l]) => `<div><dt>${esc(t(l))}</dt><dd>${esc(t(w[k]))}</dd></div>`).join('')}</dl><div class="prose">${prose(w.text)}${w.link ? link(w.link) : ''}</div></section>`;
+  h += `<section class="body"><dl class="facts">${facts.map(([k, l]) => `<div><dt>${esc(t(l))}</dt><dd>${Array.isArray(w[k]) ? `<ul>${w[k].map(x => `<li>${esc(t(x))}</li>`).join('')}</ul>` : esc(t(w[k]))}</dd></div>`).join('')}</dl><div class="prose">${prose(w.text)}${w.link ? link(w.link) : ''}</div></section>`;
   if (w.chapters) h += `<section><h2 class="h2">${esc(t(UI.chapters))}</h2><div class="chapters">${w.chapters.map(s => bySlug[s]).map(c =>
     `<a href="#${c.slug}">${img(c.cover, t(c.title))}<h3>${esc(t(c.title))}</h3><p>${esc(t(c.place))}</p></a>`).join('')}</div></section>`;
-  if (w.section) {
-    const s = w.section;
-    h += `<section class="part"><div class="split"><div class="pic">${shot(s.img, t(s.title))}</div><div><h2 class="h2">${esc(t(s.title))}</h2><div class="prose">${prose(s.text)}${s.link ? link(s.link) : ''}</div></div></div>${s.gallery ? rows(s.gallery, t(s.title), s.goal || 2.4) : ''}</section>`;
-  }
+  (w.sections || []).forEach(s => {
+    h += `<section class="part split"><div><h2 class="h2">${esc(t(s.title))}</h2><div class="prose">${prose(s.text)}${s.link ? link(s.link) : ''}</div></div>${rows(s.imgs, t(s.title), 9, 1.1, s.caps)}</section>`;
+  });
   if (w.video) {
     const [v, poster, beside] = w.video;
     h += `<section class="part"><div class="duo"><video controls playsinline preload="none" poster="assets/img/${poster}.webp" style="aspect-ratio:${ratio(poster)}"><source src="assets/video/${v}.mp4" type="video/mp4"></video><div>${shot(beside, name)}</div></div><div style="height:var(--gap)"></div>${rows(w.gallery.filter(n => n !== beside && n !== poster), name)}</section>`;

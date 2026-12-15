@@ -21,13 +21,19 @@ window.WORKS = [
    "ru": "Прогулка по первой улице, которая стала знакомой после переезда на Кипр. В октябре 2026 работу показали на WIP Festival в Никосии."
   },
   "row": [
-   "wip_street_cat",
-   "wip_controller"
+   "wip_street_day",
+   "wip_tv"
   ],
-  "shown": {
-   "en": "WIP Arts & Technology Festival, Nicosia, 16–25 October 2026. Kolla Market, Limassol, October 2025",
-   "ru": "WIP Arts & Technology Festival, Никосия, 16–25 октября 2026. Kolla Market, Лимассол, октябрь 2025"
-  },
+  "shown": [
+   {
+    "en": "WIP Arts & Technology Festival, Nicosia, 16–25 October 2026",
+    "ru": "WIP Arts & Technology Festival, Никосия, 16–25 октября 2026"
+   },
+   {
+    "en": "Kolla Market, Limassol, October 2025",
+    "ru": "Kolla Market, Лимассол, октябрь 2025"
+   }
+  ],
   "music": {
    "en": "analog_mannequin, Milk Cassette X.mp3",
    "ru": "analog_mannequin, Milk Cassette X.mp3"
@@ -51,31 +57,31 @@ window.WORKS = [
    "en": "My Cyprus Walk is a digital walk along one street, the first to feel familiar after arriving in Cyprus. It is built from 3D scans, photos and videos, and it is about how memory keeps a place: with gaps, wrong proportions and a few details that stay very sharp.\n\nThe street looks like a small island in open water. A stray cat waits by the door, the sea is visible at the end of the road, and it is always close to sunset. A compass in the corner helps you find your way from one memory to the next.",
    "ru": "My Cyprus Walk — цифровая прогулка по одной улице, первой, которая стала знакомой после переезда на Кипр. Она собрана из 3D-сканов, фотографий и видео и рассказывает о том, как память хранит место: с пробелами, сбитыми пропорциями и несколькими деталями, которые видны очень чётко.\n\nУлица похожа на маленький остров в открытой воде. У двери ждёт бездомный кот, в конце дороги видно море, и всё время почти закат. Компас в углу помогает дойти от одного воспоминания до другого."
   },
-  "section": {
-   "title": {
-    "en": "At WIP Festival 2026",
-    "ru": "На WIP Festival 2026"
-   },
-   "img": "wip_table",
-   "text": {
-    "en": "In October 2026 the walk spent ten days at Stes Koroues, a café on Ermou Street in the old town of Nicosia. It was part of WIP Arts & Technology Festival, whose theme that year was Flows, and belonged to the festival’s Traces cluster.\n\nWe set it up like a corner of someone’s home, with a checked oilcloth, a white Toshiba TV, headphones, a controller and a Greek grammar book. It is played by one person at a time.\n\nFor the festival we made an offline version with more to find, including oranges on the road, pigeons that take off when you come close and a coffee left on the bonnet of a car. There are 14 memories in total. When the last one is found, it gets dark, the street lamps come on and the screen says «Η ανάμνηση αποθηκεύτηκε», “memory saved”. Then the sunset returns for the next visitor.",
-    "ru": "В октябре 2026 прогулка десять дней стояла в Stes Koroues, кафе на улице Эрму в старом городе Никосии. Это была часть WIP Arts & Technology Festival с темой Flows, работа вошла в кластер Traces.\n\nМы собрали её как угол чьей-то квартиры: клеёнка в клетку, белый телевизор Toshiba, наушники, геймпад и учебник греческой грамматики. Играет один человек за раз.\n\nДля фестиваля мы сделали офлайн-версию, в которой больше находок: апельсины на дороге, голуби, которые взлетают, если подойти, и стакан кофе, забытый на капоте. Всего на улице 14 воспоминаний. Когда найдено последнее, темнеет, загораются фонари и на экране появляется «Η ανάμνηση αποθηκεύτηκε», «память сохранена». Потом закат возвращается для следующего зрителя."
-   },
-   "gallery": [
-    "wip_tv",
-    "wip_plate",
-    "wip_controller"
-   ],
-   "link": {
-    "href": "https://2026wip.cyens.org.cy/my-cyprus-walk/",
-    "label": {
-     "en": "The work on the festival website",
-     "ru": "Работа на сайте фестиваля"
+  "sections": [
+   {
+    "title": {
+     "en": "At WIP Festival 2026",
+     "ru": "На WIP Festival 2026"
+    },
+    "imgs": [
+     "wip_tv",
+     "wip_plate"
+    ],
+    "text": {
+     "en": "In October 2026 the walk spent ten days at Stes Koroues, a café on Ermou Street in the old town of Nicosia. It was part of WIP Arts & Technology Festival, whose theme that year was Flows, and belonged to the festival’s Traces cluster.\n\nWe set it up like a corner of someone’s home, with a checked oilcloth, a white Toshiba TV, headphones, a controller and a Greek grammar book. It is played by one person at a time.\n\nFor the festival we made an offline version with more to find, including oranges on the road, pigeons that take off when you come close and a coffee left on the bonnet of a car. There are 14 memories in total. When the last one is found, it gets dark, the street lamps come on and the screen says «Η ανάμνηση αποθηκεύτηκε», “memory saved”. Then the sunset returns for the next visitor.",
+     "ru": "В октябре 2026 прогулка десять дней стояла в Stes Koroues, кафе на улице Эрму в старом городе Никосии. Это была часть WIP Arts & Technology Festival с темой Flows, работа вошла в кластер Traces.\n\nМы собрали её как угол чьей-то квартиры: клеёнка в клетку, белый телевизор Toshiba, наушники, геймпад и учебник греческой грамматики. Играет один человек за раз.\n\nДля фестиваля мы сделали офлайн-версию, в которой больше находок: апельсины на дороге, голуби, которые взлетают, если подойти, и стакан кофе, забытый на капоте. Всего на улице 14 воспоминаний. Когда найдено последнее, темнеет, загораются фонари и на экране появляется «Η ανάμνηση αποθηκεύτηκε», «память сохранена». Потом закат возвращается для следующего зрителя."
+    },
+    "link": {
+     "href": "https://2026wip.cyens.org.cy/my-cyprus-walk/",
+     "label": {
+      "en": "The work on the festival website",
+      "ru": "Работа на сайте фестиваля"
+     }
     }
    }
-  },
+  ],
   "gallery": [
-   "wip_street_oranges",
+   "wip_street_cat",
    "wip_street_pigeons",
    "wip_street_tavern",
    "wip_street_lamps",
@@ -88,8 +94,8 @@ window.WORKS = [
  {
   "slug": "oasis",
   "title": {
-   "en": "Oasis",
-   "ru": "Оазис"
+   "en": "Oasis x Kolla",
+   "ru": "Oasis x Kolla"
   },
   "year": "2026",
   "place": {
@@ -100,57 +106,81 @@ window.WORKS = [
    "en": "Immersive space with projection and light",
    "ru": "Пространство с проекцией и светом"
   },
-  "with": {
-   "en": "Polina Koroleva and Kolla",
-   "ru": "Полина Королева и Kolla"
+  "collab": {
+   "en": "Kolla",
+   "ru": "Kolla"
+  },
+  "producer": {
+   "en": "Polina Koroleva, Kolla",
+   "ru": "Полина Королева, Kolla"
   },
   "tech2": {
-   "en": "Maxim Tulin",
-   "ru": "Максим Тулин"
+   "en": "Max Tulin",
+   "ru": "Макс Тулин"
   },
   "video2": {
    "en": "Mikhail Terekhov",
    "ru": "Михаил Терехов"
   },
+  "shown": [
+   {
+    "en": "Cyberness: Oasis Market, Kolla, Limassol, September 2026",
+    "ru": "Cyberness: Oasis Market, Kolla, Лимассол, сентябрь 2026"
+   }
+  ],
   "line": {
-   "en": "A cool room full of water, made for the middle of a dry August.",
-   "ru": "Прохладная комната, полная воды, для середины засушливого августа."
+   "en": "A dark, cool room where the water Cyprus runs out of every summer comes back to the surface.",
+   "ru": "Тёмная прохладная комната, в которой на поверхность выходит вода, которой Кипру не хватает каждое лето."
   },
   "row": [
    "oasis_drops",
-   "oasis_waterfall",
    "oasis_violet",
+   "oasis_waterfall",
    "oasis_blue"
   ],
   "lead": [
-   "oasis_drops",
-   "oasis_waterfall",
    "oasis_violet",
+   "oasis_drops",
    "oasis_blue"
   ],
-  "leadGoal": 2.2,
+  "leadGoal": 1.7,
   "text": {
-   "en": "August 2026 in Limassol was hot and dry, and we wanted to give people a corner where they could cool down. Together with Polina Koroleva and Kolla we turned a whole room into a space filled with water.\n\nWater was projected onto fabric that covered the wall and the ceiling, running down as a waterfall or breaking up into slow drops. The reflective floor picked up the light, and there were silver cushions to sit on.",
-   "ru": "В августе 2026 в Лимассоле было жарко и сухо, и нам хотелось дать людям уголок, где можно остыть. Вместе с Полиной Королевой и Kolla мы превратили целую комнату в пространство, наполненное водой.\n\nВода проецировалась на ткань, которая закрывала стену и потолок: то стекала водопадом, то распадалась на медленные капли. Отражающий пол подхватывал свет, а сидеть можно было на серебристых пуфах."
+   "en": "It hardly rains in Cyprus from May to September. By the end of summer the reservoirs are shallow, and the water that is left sits underground and in cisterns. Everyone on the island depends on it, and almost nobody sees it.\n\nThe September market at Kolla was called Oasis, and for us an oasis on this island is simply water you can be close to. So we made a room where the hidden water comes out. It falls down the fabric, slows into separate drops and spreads over the reflective floor.\n\nWe wanted people to come in from the heat, sit down inside the water and cool off. Then they go back out to the dry street, and it is easier to notice how little of it there is.",
+   "ru": "С мая по сентябрь на Кипре почти не бывает дождя. К концу лета водохранилища мелеют, а оставшаяся вода стоит под землёй и в цистернах. От неё зависит весь остров, и почти никто её не видит.\n\nСентябрьский маркет в Kolla назывался Oasis, а оазис на этом острове для нас — просто вода, рядом с которой можно побыть. Поэтому мы сделали комнату, где скрытая вода выходит наружу. Она падает по ткани, замедляется до отдельных капель и растекается по отражающему полу.\n\nМы хотели, чтобы люди зашли с жары, сели внутри этой воды и остыли. А потом вышли обратно на сухую улицу, где проще заметить, как её здесь мало."
   },
-  "section": {
-   "title": {
-    "en": "Concept",
-    "ru": "Концепт"
-   },
-   "img": "oasis_concept",
-   "text": {
-    "en": "This is the render we started from: a waterfall on fabric, light along the walls, blue translucent curtains and soft places to sit.",
-    "ru": "С этого рендера всё началось: водопад на ткани, свет вдоль стен, синие полупрозрачные шторы и мягкие места, где можно посидеть."
+  "sections": [
+   {
+    "title": {
+     "en": "From the sketch to the room",
+     "ru": "От эскиза к комнате"
+    },
+    "imgs": [
+     "oasis_concept",
+     "oasis_waterfall"
+    ],
+    "caps": [
+     {
+      "en": "Sketch",
+      "ru": "Эскиз"
+     },
+     {
+      "en": "In the room",
+      "ru": "В комнате"
+     }
+    ],
+    "text": {
+     "en": "In the sketch the waterfall was at the far end of a hall, and people watched it from sofas, like a screen.\n\nIn the real room we brought it much closer. The fabric covers the wall and continues overhead, so the water starts above you. The reflective floor carries it on under your feet, and the only furniture left is a few silver cushions.",
+     "ru": "В эскизе водопад был в дальнем конце зала, и на него смотрели с диванов, как на экран.\n\nВ настоящей комнате мы придвинули его вплотную. Ткань закрывает стену и продолжается над головой, поэтому вода начинается прямо над вами. Отражающий пол ведёт её дальше под ноги, а из мебели осталось несколько серебристых пуфов."
+    }
    }
-  },
+  ],
   "gallery": []
  },
  {
   "slug": "solv",
   "title": {
-   "en": "SØLV",
-   "ru": "SØLV"
+   "en": "SØLV Studio Event Visuals",
+   "ru": "SØLV Studio Event Visuals"
   },
   "year": "2026",
   "place": {
@@ -231,26 +261,59 @@ window.WORKS = [
    "delonix-regia",
    "tulipa-cypria"
   ],
-  "shown": {
-   "en": "BYOB Cyprus x modular session, September 2026. Kolla, Limassol, May 2026. Afterburn Cyprus, October 2025",
-   "ru": "BYOB Cyprus x modular session, сентябрь 2026. Kolla, Лимассол, май 2026. Afterburn Cyprus, октябрь 2025"
-  },
-  "section": {
-   "title": {
-    "en": "At Kolla, May 2026",
-    "ru": "На Kolla, май 2026"
+  "shown": [
+   {
+    "en": "BYOB Cyprus x modular session, September 2026",
+    "ru": "BYOB Cyprus x modular session, сентябрь 2026"
    },
-   "img": "flora_kolla_3",
-   "text": {
-    "en": "In May 2026 the flowers came to the city. We showed the series at Kolla in Limassol and projected it onto a large window, so the petals and leaves were split by its frames.",
-    "ru": "В мае 2026 цветы оказались в городе. Мы показали серию на Kolla в Лимассоле и спроецировали её на большое окно, переплёт которого делил лепестки и листья на части."
+   {
+    "en": "Kolla, Limassol, May 2026",
+    "ru": "Kolla, Лимассол, май 2026"
    },
-   "gallery": [
-    "flora_kolla_1",
-    "flora_kolla_2"
-   ],
-   "goal": 1.6
-  },
+   {
+    "en": "Afterburn Cyprus, October 2025",
+    "ru": "Afterburn Cyprus, октябрь 2025"
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "en": "At Kolla, May 2026",
+     "ru": "В Kolla, май 2026"
+    },
+    "imgs": [
+     "flora_kolla_3",
+     "flora_kolla_1",
+     "flora_kolla_2"
+    ],
+    "text": {
+     "en": "In May 2026 the flowers came to the city. We showed the series at Kolla in Limassol and projected it onto a large window, so the petals and leaves were split by its frames.",
+     "ru": "В мае 2026 цветы оказались в городе. Мы показали серию в Kolla в Лимассоле и спроецировали её на большое окно, переплёт которого делил лепестки и листья на части."
+    }
+   },
+   {
+    "title": {
+     "en": "At Afterburn Cyprus, October 2025",
+     "ru": "На Afterburn Cyprus, октябрь 2025"
+    },
+    "imgs": [
+     "tulip_05",
+     "tulip_06",
+     "tulip_03"
+    ],
+    "text": {
+     "en": "In October 2025 we took Tulipa cypria to Afterburn Cyprus. There was no screen, only a large rock in an open field and a projector on a tripod.\n\nWe switched it on at sunset, when the flower was barely visible. As it got dark, it grew brighter, until the rock was the only thing left to look at.",
+     "ru": "В октябре 2025 мы привезли Tulipa cypria на Afterburn Cyprus. Экраном стал большой камень в открытом поле, рядом на штативе стоял проектор.\n\nМы включили его на закате, когда цветок было едва видно. С темнотой он становился ярче, пока вокруг не осталось ничего, кроме светящегося камня."
+    },
+    "link": {
+     "href": "https://www.instagram.com/afterburn.cy/",
+     "label": {
+      "en": "Afterburn Cyprus on Instagram",
+      "ru": "Afterburn Cyprus в Instagram"
+     }
+    }
+   }
+  ],
   "gallery": []
  },
  {
@@ -308,7 +371,7 @@ window.WORKS = [
    "en": "Interactive installation",
    "ru": "Интерактивная инсталляция"
   },
-  "with": {
+  "collab": {
    "en": "Kolla",
    "ru": "Kolla"
   },
@@ -358,9 +421,18 @@ window.WORKS = [
    "en": "Interactive gallery installation",
    "ru": "Интерактивная галерейная инсталляция"
   },
-  "with": {
-   "en": "Anya Krol",
-   "ru": "Аня Крол"
+  "shown": [
+   {
+    "en": "Cabinets 2, Prihodi Risovat art studio, 17 Pokrovka Street, Moscow, 25 May 2025",
+    "ru": "«Кабинеты 2», студия «Приходи рисовать», Покровка, 17, Москва, 25 мая 2025"
+   }
+  ],
+  "link": {
+   "href": "https://annakrol.tech",
+   "label": {
+    "en": "Anya Krol’s website",
+    "ru": "Сайт Ани Крол"
+   }
   },
   "line": {
    "en": "A digital avatar lives in an old Sony TV, watches who is in the room and talks back.",
@@ -372,17 +444,39 @@ window.WORKS = [
   ],
   "cover": "tri_wide",
   "text": {
-   "en": "An installation shaped like a message from a producer's desk.\n\nA digital avatar lives inside an old Sony Trinitron. It detects how many people are present, their gestures and surrounding objects — and reacts in real time: speaking, joking, asking to upload photos via QR, or responding to specific actions. When someone tries to film the piece, the avatar picks up a phone and films them back — creating a live feedback loop that feels startlingly personal.\n\nThe sense of presence comes from direct visitors interactions with surrounding objects. Solo viewers get more intimate responses; groups trigger shared stories.\n\nContent adapts to context. It's a living memory archive — with videos, phrases, and artifacts. We missed working side by side, so we built this digital table. The installation speaks to a kind of closeness that's often missing in a digital world.",
-   "ru": "Инсталляция-письмо с продюсерского стола.\n\nЦифровой аватар живет внутри старого Sony Trinitron. Он распознает количество зрителей, жесты, предметы — и реагирует: говорит, шутит, просит загрузить фото через QR, комментирует происходящее. Когда зритель один, реакции становятся более личными. В группе — общими и энергичными.\n\nКонтент варьируется в зависимости от ситуации. Это живой архив памяти — видео, фразы, артефакты. Мы скучаем по совместной работе — поэтому собрали этот цифровой стол.\n\nСистема работает на TouchDesigner и сенсорах Palatine Vision."
+   "en": "Two friends used to work side by side. Kris moved to an island, Anya stayed in the city and collects old tech. Trinitron Connect II is a letter between them in the form of a producer’s desk, with books, notes, stickers and an old Sony Trinitron that shows the sea and speaks in a friend’s voice.\n\nA digital avatar lives in the TV. The system sees how many people are in the room, what they do and which objects they pick up, and the avatar answers: it talks, jokes and asks for a photo through a QR code. If you start filming it, it takes out a phone and films you back. When you are alone with it, the conversation gets more personal.\n\nThe piece was shown on 25 May 2025 at Cabinets 2, a one-day exhibition that took over a whole floor of 17 Pokrovka Street in Moscow. There were ten rooms, each with its own curator. Ours was curated by Anya Krol and was called “Krolbinet”, her surname joined with the Russian word for a study.",
+   "ru": "Две подруги раньше работали бок о бок. Крис уехала жить на остров, Аня осталась в городе и собирает старую технику. Trinitron Connect II — письмо между ними в виде продюсерского стола: книги, заметки, стикеры и старый Sony Trinitron, в котором видно море и слышно голос подруги.\n\nВ телевизоре живёт цифровой аватар. Система видит, сколько человек в комнате, что они делают и какие предметы берут, и аватар отвечает: говорит, шутит, просит прислать фото по QR-коду. Если начать его снимать, он достаёт телефон и снимает в ответ. Когда вы с ним наедине, разговор становится более личным.\n\nРаботу показали 25 мая 2025 на «Кабинетах 2», однодневной выставке, которая заняла целый этаж на Покровке, 17. Там было десять комнат, и у каждой свой куратор. Нашу курировала Аня Крол, и называлась она «Крольбинет»."
   },
   "tech": {
    "en": "Palatine Vision sensors, TouchDesigner",
    "ru": "Сенсоры Palatine Vision, TouchDesigner"
   },
-  "team": {
-   "en": "Anya Krol, Kristina Kubrina, Tanya Katranina, Daniil Karkozov, Valery Grechin, Dmitry Kornev",
-   "ru": "Аня Крол, Кристина Кубрина, Таня Катранина, Даниил Каркозов, Валерий Гречин, Дмитрий Корнев"
-  },
+  "team": [
+   {
+    "en": "Anya Krol, curator and author",
+    "ru": "Аня Крол, куратор и автор"
+   },
+   {
+    "en": "Kristina Kubrina, author",
+    "ru": "Кристина Кубрина, автор"
+   },
+   {
+    "en": "Daniil Karkozov, engineer",
+    "ru": "Даниил Каркозов, инженер"
+   },
+   {
+    "en": "Tanya Katranina, set",
+    "ru": "Таня Катранина, сет"
+   },
+   {
+    "en": "Valery Grechin",
+    "ru": "Валерий Гречин"
+   },
+   {
+    "en": "Dmitry Kornev",
+    "ru": "Дмитрий Корнев"
+   }
+  ],
   "video": [
    "tri",
    "tri00",
@@ -571,10 +665,7 @@ window.WORKS = [
   "gallery": [
    "tulip_01",
    "tulip_02",
-   "tulip_03",
    "tulip_04",
-   "tulip_05",
-   "tulip_06",
    "tulip_07"
   ]
  }
@@ -654,13 +745,21 @@ window.UI = {
    "en": "Format",
    "ru": "Формат"
   },
-  "with": {
-   "en": "With",
-   "ru": "Вместе с"
-  },
   "shown": {
    "en": "Shown at",
    "ru": "Показ"
+  },
+  "collab": {
+   "en": "Collaboration with",
+   "ru": "Коллаборация с"
+  },
+  "producer": {
+   "en": "Producer",
+   "ru": "Продюсер"
+  },
+  "with": {
+   "en": "With",
+   "ru": "Вместе с"
   },
   "tech2": {
    "en": "Technical director",
@@ -732,24 +831,24 @@ window.SHOWS = [
    "ru": "Ювелирная студия SØLV, Лимассол"
   },
   {
-   "en": "SØLV",
-   "ru": "SØLV"
+   "en": "SØLV Studio Event Visuals",
+   "ru": "SØLV Studio Event Visuals"
   },
   "solv",
   "https://solv.store/"
  ],
  [
   {
-   "en": "Aug 2026",
-   "ru": "Авг 2026"
+   "en": "Sep 2026",
+   "ru": "Сен 2026"
   },
   {
-   "en": "Kolla, Limassol",
-   "ru": "Kolla, Лимассол"
+   "en": "Cyberness: Oasis Market, Kolla, Limassol",
+   "ru": "Cyberness: Oasis Market, Kolla, Лимассол"
   },
   {
-   "en": "Oasis",
-   "ru": "Оазис"
+   "en": "Oasis x Kolla",
+   "ru": "Oasis x Kolla"
   },
   "oasis",
   ""
@@ -820,12 +919,12 @@ window.SHOWS = [
  ],
  [
   {
-   "en": "2025",
-   "ru": "2025"
+   "en": "May 2025",
+   "ru": "Май 2025"
   },
   {
-   "en": "Gallery installation, Moscow",
-   "ru": "Галерейная инсталляция, Москва"
+   "en": "Cabinets 2, 17 Pokrovka Street, Moscow",
+   "ru": "«Кабинеты 2», Покровка, 17, Москва"
   },
   {
    "en": "Trinitron Connect II",
