@@ -47,6 +47,9 @@ function home() {
     `<li><span>${esc(t(y))}</span><span>${href ? `<a href="${href}" target="_blank" rel="noopener">${esc(t(where))}</a>` : esc(t(where))}</span><span>${slug ? `<a href="#${slug}">${esc(t(what))}</a>` : esc(t(what))}</span></li>`).join('')}</ul></section>`;
 }
 
+/* Kolla is a link wherever it appears as a collaborator or a venue */
+const fact = (k, x) => ['collab', 'shown'].includes(k) ? esc(t(x)).replace(/Kolla( Market)?/, '<a href="https://www.instagram.com/kolla.cy/" target="_blank" rel="noopener">$&</a>') : esc(t(x));
+
 function work(w) {
   const name = t(w.title), facts = Object.entries(UI.f).filter(([k]) => w[k]);
   const list = w.series ? bySlug[w.series].chapters.map(s => bySlug[s]) : top;
@@ -56,7 +59,7 @@ function work(w) {
   else if (w.lead) h += rows(w.lead, name, w.leadGoal, 1.7);
   else if (w.vimeo) h += `<div class="video" style="aspect-ratio:${Math.max(1.6, ratio(w.cover))}"><button class="watch" type="button" data-vimeo="${w.vimeo}">${img(w.cover, name, 1)}<span>${esc(t(UI.play))}</span></button></div>`;
   else h += `<div class="lead">${img(w.cover, name, 1)}</div>`;
-  h += `<section class="body"><dl class="facts">${facts.map(([k, l]) => `<div><dt>${esc(t(l))}</dt><dd>${Array.isArray(w[k]) && w[k].length > 1 ? `<ul>${w[k].map(x => `<li>${esc(t(x))}</li>`).join('')}</ul>` : esc(t([].concat(w[k])[0]))}</dd></div>`).join('')}</dl><div class="prose">${prose(w.text)}${w.link ? link(w.link) : ''}</div></section>`;
+  h += `<section class="body"><dl class="facts">${facts.map(([k, l]) => `<div><dt>${esc(t(l))}</dt><dd>${Array.isArray(w[k]) && w[k].length > 1 ? `<ul>${w[k].map(x => `<li>${fact(k, x)}</li>`).join('')}</ul>` : fact(k, [].concat(w[k])[0])}</dd></div>`).join('')}</dl><div class="prose">${prose(w.text)}${w.link ? link(w.link) : ''}</div></section>`;
   if (w.chapters) h += `<section><h2 class="h2">${esc(t(UI.chapters))}</h2><div class="chapters">${w.chapters.map(s => bySlug[s]).map(c =>
     `<a href="#${c.slug}">${img(c.cover, t(c.title))}<h3>${esc(t(c.title))}</h3><p>${esc(t(c.place))}</p></a>`).join('')}</div></section>`;
   (w.sections || []).forEach(s => {

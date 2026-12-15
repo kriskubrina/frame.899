@@ -289,6 +289,13 @@ window.WORKS = [
     "text": {
      "en": "In May 2026 the flowers came to the city. We showed the series at Kolla in Limassol and projected it onto a large window, so the petals and leaves were split by its frames.",
      "ru": "В мае 2026 цветы оказались в городе. Мы показали серию в Kolla в Лимассоле и спроецировали её на большое окно, переплёт которого делил лепестки и листья на части."
+    },
+    "link": {
+     "href": "https://www.instagram.com/kolla.cy/",
+     "label": {
+      "en": "Kolla on Instagram",
+      "ru": "Kolla в Instagram"
+     }
     }
    },
    {
@@ -851,7 +858,7 @@ window.SHOWS = [
    "ru": "Oasis x Kolla"
   },
   "oasis",
-  ""
+  "https://www.instagram.com/kolla.cy/"
  ],
  [
   {
@@ -867,7 +874,7 @@ window.SHOWS = [
    "ru": "Cyprus Flora"
   },
   "cyprus-flora",
-  ""
+  "https://www.instagram.com/kolla.cy/"
  ],
  [
   {
@@ -899,7 +906,7 @@ window.SHOWS = [
    "ru": "My Cyprus Walk"
   },
   "my-cyprus-walk",
-  ""
+  "https://www.instagram.com/kolla.cy/"
  ],
  [
   {
@@ -915,7 +922,7 @@ window.SHOWS = [
    "ru": "Trace x Kolla"
   },
   "trace-x-kolla",
-  ""
+  "https://www.instagram.com/kolla.cy/"
  ],
  [
   {
