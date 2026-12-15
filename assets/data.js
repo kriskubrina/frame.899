@@ -2,6 +2,91 @@
    Image names refer to files in assets/img/*.webp */
 window.WORKS = [
  {
+  "slug": "oasis",
+  "title": {
+   "en": "Oasis x Kolla",
+   "ru": "Oasis x Kolla"
+  },
+  "year": "2026",
+  "place": {
+   "en": "Kolla, Limassol",
+   "ru": "Kolla, Лимассол"
+  },
+  "type": {
+   "en": "Immersive space with projection and light",
+   "ru": "Пространство с проекцией и светом"
+  },
+  "collab": {
+   "en": "Kolla",
+   "ru": "Kolla"
+  },
+  "producer": {
+   "en": "Polina Koroleva",
+   "ru": "Полина Королева"
+  },
+  "tech2": {
+   "en": "Maxim Tulin",
+   "ru": "Максим Тулин"
+  },
+  "video2": {
+   "en": "Mikhail Terekhov",
+   "ru": "Михаил Терехов"
+  },
+  "shown": [
+   {
+    "en": "Cyberness: Oasis Market, Kolla, Limassol, September 2026",
+    "ru": "Cyberness: Oasis Market, Kolla, Лимассол, сентябрь 2026"
+   }
+  ],
+  "line": {
+   "en": "A dark, cool room where the water Cyprus runs out of every summer comes back to the surface.",
+   "ru": "Тёмная прохладная комната, в которой на поверхность выходит вода, которой Кипру не хватает каждое лето."
+  },
+  "row": [
+   "oasis_drops",
+   "oasis_violet",
+   "oasis_waterfall",
+   "oasis_blue"
+  ],
+  "lead": [
+   "oasis_violet",
+   "oasis_drops",
+   "oasis_blue"
+  ],
+  "leadGoal": 1.7,
+  "text": {
+   "en": "It hardly rains in Cyprus from May to September. By the end of summer the reservoirs are shallow, and the water that is left sits underground and in cisterns. Everyone on the island depends on it, and almost nobody sees it.\n\nThe September market at Kolla was called Oasis, and for us an oasis on this island is simply water you can be close to. So we made a room where the hidden water comes out. It falls down the fabric, slows into separate drops and spreads over the reflective floor.\n\nWe wanted people to come in from the heat, sit down inside the water and cool off. Then they go back out to the dry street, and it is easier to notice how little of it there is.",
+   "ru": "С мая по сентябрь на Кипре почти не бывает дождя. К концу лета водохранилища мелеют, а оставшаяся вода стоит под землёй и в цистернах. От неё зависит весь остров, и почти никто её не видит.\n\nСентябрьский маркет в Kolla назывался Oasis, а оазис на этом острове для нас — просто вода, рядом с которой можно побыть. Поэтому мы сделали комнату, где скрытая вода выходит наружу. Она падает по ткани, замедляется до отдельных капель и растекается по отражающему полу.\n\nМы хотели, чтобы люди зашли с жары, сели внутри этой воды и остыли. А потом вышли обратно на сухую улицу, где проще заметить, как её здесь мало."
+  },
+  "sections": [
+   {
+    "title": {
+     "en": "From the sketch to the room",
+     "ru": "От эскиза к комнате"
+    },
+    "imgs": [
+     "oasis_concept",
+     "oasis_waterfall"
+    ],
+    "caps": [
+     {
+      "en": "Sketch",
+      "ru": "Эскиз"
+     },
+     {
+      "en": "In the room",
+      "ru": "В комнате"
+     }
+    ],
+    "text": {
+     "en": "In the sketch the waterfall was at the far end of a hall, and people watched it from a distance, like a screen.\n\nIn the real room we brought it much closer. The fabric covers the wall and continues overhead, so the water starts above you. We also made the floor mirrored. The projection and the light repeat in it, so the waterfall doesn’t stop at the wall and carries on under your feet.",
+     "ru": "В эскизе водопад был в дальнем конце зала, и на него смотрели издалека, как на экран.\n\nВ настоящей комнате мы придвинули его вплотную. Ткань закрывает стену и продолжается над головой, поэтому вода начинается прямо над вами. Пол мы сделали зеркальным. В нём повторяются проекция и свет, поэтому водопад не заканчивается у стены, а продолжается под ногами."
+    }
+   }
+  ],
+  "gallery": []
+ },
+ {
   "slug": "my-cyprus-walk",
   "title": {
    "en": "My Cyprus Walk",
@@ -90,91 +175,6 @@ window.WORKS = [
    "mycy05",
    "mycy01"
   ]
- },
- {
-  "slug": "oasis",
-  "title": {
-   "en": "Oasis x Kolla",
-   "ru": "Oasis x Kolla"
-  },
-  "year": "2026",
-  "place": {
-   "en": "Kolla, Limassol",
-   "ru": "Kolla, Лимассол"
-  },
-  "type": {
-   "en": "Immersive space with projection and light",
-   "ru": "Пространство с проекцией и светом"
-  },
-  "collab": {
-   "en": "Kolla",
-   "ru": "Kolla"
-  },
-  "producer": {
-   "en": "Polina Koroleva",
-   "ru": "Полина Королева"
-  },
-  "tech2": {
-   "en": "Maxim Tulin",
-   "ru": "Максим Тулин"
-  },
-  "video2": {
-   "en": "Mikhail Terekhov",
-   "ru": "Михаил Терехов"
-  },
-  "shown": [
-   {
-    "en": "Cyberness: Oasis Market, Kolla, Limassol, September 2026",
-    "ru": "Cyberness: Oasis Market, Kolla, Лимассол, сентябрь 2026"
-   }
-  ],
-  "line": {
-   "en": "A dark, cool room where the water Cyprus runs out of every summer comes back to the surface.",
-   "ru": "Тёмная прохладная комната, в которой на поверхность выходит вода, которой Кипру не хватает каждое лето."
-  },
-  "row": [
-   "oasis_drops",
-   "oasis_violet",
-   "oasis_waterfall",
-   "oasis_blue"
-  ],
-  "lead": [
-   "oasis_violet",
-   "oasis_drops",
-   "oasis_blue"
-  ],
-  "leadGoal": 1.7,
-  "text": {
-   "en": "It hardly rains in Cyprus from May to September. By the end of summer the reservoirs are shallow, and the water that is left sits underground and in cisterns. Everyone on the island depends on it, and almost nobody sees it.\n\nThe September market at Kolla was called Oasis, and for us an oasis on this island is simply water you can be close to. So we made a room where the hidden water comes out. It falls down the fabric, slows into separate drops and spreads over the reflective floor.\n\nWe wanted people to come in from the heat, sit down inside the water and cool off. Then they go back out to the dry street, and it is easier to notice how little of it there is.",
-   "ru": "С мая по сентябрь на Кипре почти не бывает дождя. К концу лета водохранилища мелеют, а оставшаяся вода стоит под землёй и в цистернах. От неё зависит весь остров, и почти никто её не видит.\n\nСентябрьский маркет в Kolla назывался Oasis, а оазис на этом острове для нас — просто вода, рядом с которой можно побыть. Поэтому мы сделали комнату, где скрытая вода выходит наружу. Она падает по ткани, замедляется до отдельных капель и растекается по отражающему полу.\n\nМы хотели, чтобы люди зашли с жары, сели внутри этой воды и остыли. А потом вышли обратно на сухую улицу, где проще заметить, как её здесь мало."
-  },
-  "sections": [
-   {
-    "title": {
-     "en": "From the sketch to the room",
-     "ru": "От эскиза к комнате"
-    },
-    "imgs": [
-     "oasis_concept",
-     "oasis_waterfall"
-    ],
-    "caps": [
-     {
-      "en": "Sketch",
-      "ru": "Эскиз"
-     },
-     {
-      "en": "In the room",
-      "ru": "В комнате"
-     }
-    ],
-    "text": {
-     "en": "In the sketch the waterfall was at the far end of a hall, and people watched it from a distance, like a screen.\n\nIn the real room we brought it much closer. The fabric covers the wall and continues overhead, so the water starts above you. We also made the floor mirrored. The projection and the light repeat in it, so the waterfall doesn’t stop at the wall and carries on under your feet.",
-     "ru": "В эскизе водопад был в дальнем конце зала, и на него смотрели издалека, как на экран.\n\nВ настоящей комнате мы придвинули его вплотную. Ткань закрывает стену и продолжается над головой, поэтому вода начинается прямо над вами. Пол мы сделали зеркальным. В нём повторяются проекция и свет, поэтому водопад не заканчивается у стены, а продолжается под ногами."
-    }
-   }
-  ],
-  "gallery": []
  },
  {
   "slug": "solv",
