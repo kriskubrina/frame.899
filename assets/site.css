@@ -87,7 +87,7 @@ main{padding:0 var(--pad);min-height:70vh}
 
 .part{margin-bottom:var(--block)}
 .video{position:relative;background:#141316;overflow:hidden}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video iframe{color-scheme:light;position:absolute;inset:0;width:100%;height:100%;border:0}
 .watch{position:relative;display:block;width:100%;height:100%}.watch img{object-fit:cover}
 .watch span{position:absolute;left:clamp(12px,1.6vw,28px);bottom:clamp(12px,1.6vw,28px);background:var(--ink);color:#0b0b0b;font-weight:500;padding:0 20px;line-height:48px;border-radius:24px;text-shadow:none}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
