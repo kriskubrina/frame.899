@@ -56,7 +56,7 @@ function work(w) {
   else if (w.lead) h += rows(w.lead, name, w.leadGoal, 1.7);
   else if (w.vimeo) h += `<div class="video" style="aspect-ratio:${Math.max(1.6, ratio(w.cover))}"><button class="watch" type="button" data-vimeo="${w.vimeo}">${img(w.cover, name, 1)}<span>${esc(t(UI.play))}</span></button></div>`;
   else h += `<div class="lead">${img(w.cover, name, 1)}</div>`;
-  h += `<section class="body"><dl class="facts">${facts.map(([k, l]) => `<div><dt>${esc(t(l))}</dt><dd>${Array.isArray(w[k]) ? `<ul>${w[k].map(x => `<li>${esc(t(x))}</li>`).join('')}</ul>` : esc(t(w[k]))}</dd></div>`).join('')}</dl><div class="prose">${prose(w.text)}${w.link ? link(w.link) : ''}</div></section>`;
+  h += `<section class="body"><dl class="facts">${facts.map(([k, l]) => `<div><dt>${esc(t(l))}</dt><dd>${Array.isArray(w[k]) && w[k].length > 1 ? `<ul>${w[k].map(x => `<li>${esc(t(x))}</li>`).join('')}</ul>` : esc(t([].concat(w[k])[0]))}</dd></div>`).join('')}</dl><div class="prose">${prose(w.text)}${w.link ? link(w.link) : ''}</div></section>`;
   if (w.chapters) h += `<section><h2 class="h2">${esc(t(UI.chapters))}</h2><div class="chapters">${w.chapters.map(s => bySlug[s]).map(c =>
     `<a href="#${c.slug}">${img(c.cover, t(c.title))}<h3>${esc(t(c.title))}</h3><p>${esc(t(c.place))}</p></a>`).join('')}</div></section>`;
   (w.sections || []).forEach(s => {

@@ -111,12 +111,12 @@ window.WORKS = [
    "ru": "Kolla"
   },
   "producer": {
-   "en": "Polina Koroleva, Kolla",
-   "ru": "Полина Королева, Kolla"
+   "en": "Polina Koroleva",
+   "ru": "Полина Королева"
   },
   "tech2": {
-   "en": "Max Tulin",
-   "ru": "Макс Тулин"
+   "en": "Maxim Tulin",
+   "ru": "Максим Тулин"
   },
   "video2": {
    "en": "Mikhail Terekhov",
@@ -754,8 +754,8 @@ window.UI = {
    "ru": "Коллаборация с"
   },
   "producer": {
-   "en": "Producer",
-   "ru": "Продюсер"
+   "en": "Producer for Kolla",
+   "ru": "Продюсер от Kolla"
   },
   "with": {
    "en": "With",
