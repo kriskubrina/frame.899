@@ -43,8 +43,8 @@ window.WORKS = [
    }
   ],
   "line": {
-   "en": "A dark, cool room where the water Cyprus runs out of every summer comes back to the surface.",
-   "ru": "Тёмная прохладная комната, в которой на поверхность выходит вода, которой Кипру не хватает каждое лето."
+   "en": "A waterfall of light in a dark room at the Kolla market.",
+   "ru": "Водопад из света в тёмной комнате на маркете Kolla."
   },
   "row": [
    "oasis_drops",
@@ -59,8 +59,8 @@ window.WORKS = [
   ],
   "leadGoal": 1.7,
   "text": {
-   "en": "It hardly rains in Cyprus from May to September. By the end of summer the reservoirs are shallow, and the water that is left sits underground and in cisterns. Everyone on the island depends on it, and almost nobody sees it.\n\nThe September market at Kolla was called Oasis, and for us an oasis on this island is simply water you can be close to. So we made a room where the hidden water comes out. It falls down the fabric, slows into separate drops and spreads over the reflective floor.\n\nWe wanted people to come in from the heat, sit down inside the water and cool off. Then they go back out to the dry street, and it is easier to notice how little of it there is.",
-   "ru": "С мая по сентябрь на Кипре почти не бывает дождя. К концу лета водохранилища мелеют, а оставшаяся вода стоит под землёй и в цистернах. От неё зависит весь остров, и почти никто её не видит.\n\nСентябрьский маркет в Kolla назывался Oasis, а оазис на этом острове для нас — просто вода, рядом с которой можно побыть. Поэтому мы сделали комнату, где скрытая вода выходит наружу. Она падает по ткани, замедляется до отдельных капель и растекается по отражающему полу.\n\nМы хотели, чтобы люди зашли с жары, сели внутри этой воды и остыли. А потом вышли обратно на сухую улицу, где проще заметить, как её здесь мало."
+   "en": "The September market at Kolla was called Oasis. We made a dark room for it and tried to fill it with what the island lacks most at the end of summer: coolness and living water.\n\nA waterfall of light runs down the fabric stretched over the wall and ceiling. The mirrored floor reflects it, so the water is everywhere: overhead, in front of you and under your feet.",
+   "ru": "Сентябрьский маркет в Kolla назывался Oasis. Мы сделали для него тёмную комнату и попробовали наполнить её тем, чего острову больше всего не хватает в конце лета: прохладой и живой водой.\n\nПо ткани, натянутой на стену и потолок, стекает водопад из света. Зеркальный пол его отражает, и вода оказывается повсюду: над головой, перед глазами и под ногами."
   },
   "sections": [
    {
@@ -83,8 +83,8 @@ window.WORKS = [
      }
     ],
     "text": {
-     "en": "In the sketch the waterfall was at the far end of a hall, and people watched it from a distance, like a screen.\n\nIn the real room we brought it much closer. The fabric covers the wall and continues overhead, so the water starts above you. We also made the floor mirrored. The projection and the light repeat in it, so the waterfall doesn’t stop at the wall and carries on under your feet.",
-     "ru": "В эскизе водопад был в дальнем конце зала, и на него смотрели издалека, как на экран.\n\nВ настоящей комнате мы придвинули его вплотную. Ткань закрывает стену и продолжается над головой, поэтому вода начинается прямо над вами. Пол мы сделали зеркальным. В нём повторяются проекция и свет, поэтому водопад не заканчивается у стены, а продолжается под ногами."
+     "en": "The sketch set out the main things: half-darkness, falling water and cold light. The rest we worked out in the hall itself, adapting to its size, the fabric and the way the projection falls on the folds. In the real room the water moves and reflects, and the picture changes depending on where you stand.",
+     "ru": "Эскиз задал главное: полумрак, падающую воду и холодный свет. Остальное мы прорабатывали уже в зале, подстраиваясь под его размеры, ткань и то, как проекция ложится на складки. В живой комнате вода движется и отражается, и картина меняется в зависимости от того, где стоишь."
     }
    }
   ],
